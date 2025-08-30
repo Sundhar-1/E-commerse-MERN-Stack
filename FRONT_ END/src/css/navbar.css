@@ -1,0 +1,13 @@
+
+.navbar-brand {
+  width: 120px;   /* brand area width */
+  height: 50px;   /* brand area height */
+  overflow: hidden; /* hides cropped parts */
+}
+
+.navbar-brand img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes the image cover */
+  display: block;
+}

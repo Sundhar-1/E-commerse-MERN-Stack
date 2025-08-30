@@ -1,0 +1,26 @@
+
+
+    /* Make carousel full width */
+.carousel {
+  width: 100%;
+  max-width: 100%; /* prevent shrinking */
+}
+
+/* Images take full width */
+.carousel-item img {
+  width: 100%;
+  height: 70vh;         /* keep proportions */
+  object-fit: cover;    /* fills container neatly */
+  border-radius: 0;     /* remove rounded corners if you want edge-to-edge */
+}
+
+/* Optional: full viewport height (like a banner/hero) */
+.carousel-item {
+  max-height: 70vh;   /* takes full screen height */
+}
+
+.carousel-item img {
+  height: 70vh;       /* image covers full viewport */
+}
+
+

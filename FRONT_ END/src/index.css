@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+header {
+  width: 100%;
+  padding: 0 0.25em;
+  background-color: mediumblue;
+  color: aliceblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+}
+
+footer {
+  width: 100%;
+  padding: 0.25em;
+  background-color: mediumblue;
+  color: aliceblue;
+  display: grid;
+  place-content: center;
+}
+
+section{
+  border: 1px solid rgb(187, 187, 187);
+  width: fit-content;
+  margin: auto;
+  height: auto-fit;
+  text-align: center;
+  margin-top: 10px;
+}
+.item{
+  list-style: none;
+}
+main .item svg{
+  outline: none;
+  color: rgb(133, 133, 255);
+  height: auto;
+}
+main .item svg:hover{
+  color: red;
+  cursor: pointer;
+}
+main .item .edit{
+  outline: none;
+  color: rgb(0, 0, 0);
+  height: auto;
+  padding-top: 2px;
+}
+.products{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin: 10px;
+  border: none;
+}
+.product{
+  flex-grow: 1;
+}
+
+/* home womens collection */
+
+ /* <div>
+        <h4>Womens</h4>
+        <section className='womens_section'>
+            {
+                products.filter(product=>product.category==="women").map(product=>(
+                    <div className='womens_collection' key={product.id}>
+                        <h3>{product.name}</h3>
+                        <img src={product.image} alt={product.name} />
+                        <h2>{product.name}</h2>
+                        <p>Price: ${product.price}</p>
+                        <button>Add to Cart</button>
+                    </div>
+                ))
+            }
+        </section>
+    </div> */
+
+.womens_section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin: 10px;
+    border: none;
+}
+
+.womens_collection{
+    border: 1px solid rgb(187, 187, 187);
+    width: 250px;
+    height: auto-fit;
+    text-align: center;
+    padding: 10px;
+}
+.womens_collection img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+.womens_collection button{
+    padding: 10px;
+    border: none;
+    background-color: mediumblue;
+    color: white;
+    cursor: pointer;
+}
+.womens_collection button:hover{
+    background-color: blue;
+}
+.womens_collection h2{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+ /* <Carousel data-bs-theme="dark" style={{marginTop:"56px",marginBottom:"20px"}}>
+      <Carousel.Item>
+        <a href="https://ibb.co/V0s1c1zM"><img src="https://i.ibb.co/TDsfxf7P/41604840-8931691.jpg" alt="41604840-8931691" border="0" /></a>
+        <Carousel.Caption>
+          <h5></h5>
+          <p></p>
+        </Carousel.Caption>
+      </Carousel.Item>
+      <Carousel.Item>
+        <a href="https://ibb.co/p6hkHn7b"><img src="https://i.ibb.co/TDWNQrfY/35017559-8260712.jpg" alt="35017559-8260712" border="0" /></a>
+        <Carousel.Caption>
+          <h5></h5>
+          <p></p>
+        </Carousel.Caption>
+      </Carousel.Item>
+      <Carousel.Item>
+        <a href="https://ibb.co/ZR5YhCXf"><img src="https://i.ibb.co/bjT2rnm6/60390030-9485241.jpg" alt="60390030-9485241" border="0" /></a>
+        <Carousel.Caption>
+          <h5></h5>
+          <p>
+            
+          </p>
+        </Carousel.Caption>
+      </Carousel.Item>
+    </Carousel> */
+
+  Carousel a{
+    text-decoration: none;
+  }
+  Carousel img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+  }
+  Carousel h5{
+    font-size: 24px;
+    font-weight: 600;
+  }
+  Carousel p{
+    font-size: 16px;
+    font-weight: 400;
+  }
+  @media (max-width: 768px) {
+    html {
+      font-size: 16px;
+    }
+    .womens_collection{
+        width: 200px;
+    }
+    .womens_collection img{
+        width: 150px;
+        height: 150px;
+    }
+    Carousel img{
+        height: 200px;
+    }
+  }
+@media (max-width: 480px) {
+    html {
+      font-size: 14px;
+    }
+    .womens_collection{
+        width: 150px;
+    }
+    .womens_collection img{
+        width: 100px;
+        height: 100px;
+    }
+    Carousel img{
+        height: 150px;
+    }
+  }
+/* end womens collection */
+
